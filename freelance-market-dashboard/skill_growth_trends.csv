@@ -1,0 +1,181 @@
+quarter,skill,category,demand_index,avg_hourly_rate_eur,yoy_growth_pct
+2023-Q1,Web Development,Technology,145,62.54,10.8
+2023-Q1,Mobile App Development,Technology,85,78.36,20.2
+2023-Q1,Data Analysis,Data & AI,103,67.9,35.4
+2023-Q1,Machine Learning,Data & AI,107,95.95,36.2
+2023-Q1,AI/LLM Engineering,Data & AI,80,104.82,98.5
+2023-Q1,UI/UX Design,Design,118,60.91,23.4
+2023-Q1,Graphic Design,Design,183,43.41,5.2
+2023-Q1,Content Writing,Content,73,34.32,8.5
+2023-Q1,SEO/SEM,Marketing,115,57.04,16.4
+2023-Q1,Social Media Marketing,Marketing,177,39.2,16.1
+2023-Q1,Digital Marketing,Marketing,193,49.98,15.5
+2023-Q1,Video Editing,Content,187,42.9,26.1
+2023-Q1,Cloud/DevOps,Technology,165,93.0,28.6
+2023-Q1,Cybersecurity,Technology,94,101.67,41.0
+2023-Q1,Project Management,Business,135,63.89,11.9
+2023-Q1,Financial Consulting,Business,80,82.3,11.2
+2023-Q1,Legal Consulting,Business,98,99.11,9.6
+2023-Q1,Translation,Content,162,30.9,-5.2
+2023-Q1,3D Modeling,Design,117,55.66,23.8
+2023-Q1,Blockchain Development,Technology,212,103.27,15.3
+2023-Q2,Web Development,Technology,60,68.67,11.5
+2023-Q2,Mobile App Development,Technology,91,73.33,19.1
+2023-Q2,Data Analysis,Data & AI,119,67.85,36.6
+2023-Q2,Machine Learning,Data & AI,148,97.15,43.2
+2023-Q2,AI/LLM Engineering,Data & AI,175,115.17,99.1
+2023-Q2,UI/UX Design,Design,135,58.18,19.8
+2023-Q2,Graphic Design,Design,128,44.16,4.3
+2023-Q2,Content Writing,Content,117,36.26,7.9
+2023-Q2,SEO/SEM,Marketing,141,53.84,12.3
+2023-Q2,Social Media Marketing,Marketing,178,41.38,16.6
+2023-Q2,Digital Marketing,Marketing,129,50.59,19.9
+2023-Q2,Video Editing,Content,106,44.28,23.3
+2023-Q2,Cloud/DevOps,Technology,209,87.86,26.4
+2023-Q2,Cybersecurity,Technology,169,101.59,33.3
+2023-Q2,Project Management,Business,104,68.63,9.2
+2023-Q2,Financial Consulting,Business,159,87.64,13.3
+2023-Q2,Legal Consulting,Business,175,96.36,9.5
+2023-Q2,Translation,Content,166,31.44,-4.6
+2023-Q2,3D Modeling,Design,73,58.26,30.1
+2023-Q2,Blockchain Development,Technology,169,97.68,16.5
+2023-Q3,Web Development,Technology,73,68.48,14.3
+2023-Q3,Mobile App Development,Technology,213,81.7,15.0
+2023-Q3,Data Analysis,Data & AI,130,70.37,35.5
+2023-Q3,Machine Learning,Data & AI,138,97.33,36.8
+2023-Q3,AI/LLM Engineering,Data & AI,124,117.99,87.0
+2023-Q3,UI/UX Design,Design,147,61.43,22.4
+2023-Q3,Graphic Design,Design,74,48.24,4.6
+2023-Q3,Content Writing,Content,159,37.19,8.4
+2023-Q3,SEO/SEM,Marketing,140,58.15,17.5
+2023-Q3,Social Media Marketing,Marketing,66,42.94,16.0
+2023-Q3,Digital Marketing,Marketing,114,50.68,20.4
+2023-Q3,Video Editing,Content,58,45.95,23.1
+2023-Q3,Cloud/DevOps,Technology,191,89.09,33.1
+2023-Q3,Cybersecurity,Technology,190,99.65,38.6
+2023-Q3,Project Management,Business,107,66.88,8.6
+2023-Q3,Financial Consulting,Business,58,87.27,13.5
+2023-Q3,Legal Consulting,Business,190,103.23,8.4
+2023-Q3,Translation,Content,56,31.31,-4.0
+2023-Q3,3D Modeling,Design,153,57.82,26.2
+2023-Q3,Blockchain Development,Technology,145,103.35,15.6
+2023-Q4,Web Development,Technology,110,67.82,11.6
+2023-Q4,Mobile App Development,Technology,97,77.03,21.5
+2023-Q4,Data Analysis,Data & AI,134,70.64,40.7
+2023-Q4,Machine Learning,Data & AI,75,104.13,41.8
+2023-Q4,AI/LLM Engineering,Data & AI,239,117.83,84.4
+2023-Q4,UI/UX Design,Design,65,60.68,23.6
+2023-Q4,Graphic Design,Design,82,48.25,5.1
+2023-Q4,Content Writing,Content,134,35.54,7.0
+2023-Q4,SEO/SEM,Marketing,97,57.59,12.6
+2023-Q4,Social Media Marketing,Marketing,190,41.72,16.4
+2023-Q4,Digital Marketing,Marketing,102,51.63,19.1
+2023-Q4,Video Editing,Content,86,47.24,23.0
+2023-Q4,Cloud/DevOps,Technology,193,97.04,25.9
+2023-Q4,Cybersecurity,Technology,58,107.07,37.5
+2023-Q4,Project Management,Business,52,72.01,9.5
+2023-Q4,Financial Consulting,Business,120,92.14,14.2
+2023-Q4,Legal Consulting,Business,70,102.5,8.6
+2023-Q4,Translation,Content,90,33.06,-4.2
+2023-Q4,3D Modeling,Design,69,59.73,31.6
+2023-Q4,Blockchain Development,Technology,199,103.29,13.6
+2024-Q1,Web Development,Technology,194,73.69,10.2
+2024-Q1,Mobile App Development,Technology,155,79.6,19.9
+2024-Q1,Data Analysis,Data & AI,182,74.57,41.7
+2024-Q1,Machine Learning,Data & AI,105,98.23,42.6
+2024-Q1,AI/LLM Engineering,Data & AI,68,118.64,86.9
+2024-Q1,UI/UX Design,Design,162,67.44,22.1
+2024-Q1,Graphic Design,Design,61,50.12,4.8
+2024-Q1,Content Writing,Content,60,36.81,9.1
+2024-Q1,SEO/SEM,Marketing,139,60.77,17.3
+2024-Q1,Social Media Marketing,Marketing,80,42.89,22.7
+2024-Q1,Digital Marketing,Marketing,207,51.36,16.0
+2024-Q1,Video Editing,Content,69,50.97,20.6
+2024-Q1,Cloud/DevOps,Technology,128,93.73,25.6
+2024-Q1,Cybersecurity,Technology,132,110.04,42.1
+2024-Q1,Project Management,Business,183,70.68,10.8
+2024-Q1,Financial Consulting,Business,142,88.24,12.7
+2024-Q1,Legal Consulting,Business,109,97.9,8.4
+2024-Q1,Translation,Content,179,31.21,-5.9
+2024-Q1,3D Modeling,Design,169,62.06,32.9
+2024-Q1,Blockchain Development,Technology,133,105.55,15.8
+2024-Q2,Web Development,Technology,82,69.97,12.3
+2024-Q2,Mobile App Development,Technology,139,86.01,16.0
+2024-Q2,Data Analysis,Data & AI,80,73.28,35.9
+2024-Q2,Machine Learning,Data & AI,238,102.91,39.5
+2024-Q2,AI/LLM Engineering,Data & AI,146,125.1,77.6
+2024-Q2,UI/UX Design,Design,147,65.38,25.2
+2024-Q2,Graphic Design,Design,137,49.47,5.0
+2024-Q2,Content Writing,Content,141,38.04,7.2
+2024-Q2,SEO/SEM,Marketing,153,60.02,12.8
+2024-Q2,Social Media Marketing,Marketing,205,43.77,18.4
+2024-Q2,Digital Marketing,Marketing,102,57.21,17.3
+2024-Q2,Video Editing,Content,88,50.98,20.6
+2024-Q2,Cloud/DevOps,Technology,203,94.75,35.5
+2024-Q2,Cybersecurity,Technology,56,107.03,41.4
+2024-Q2,Project Management,Business,75,73.71,9.3
+2024-Q2,Financial Consulting,Business,65,92.94,9.9
+2024-Q2,Legal Consulting,Business,81,102.43,7.1
+2024-Q2,Translation,Content,124,33.22,-4.1
+2024-Q2,3D Modeling,Design,184,61.9,26.5
+2024-Q2,Blockchain Development,Technology,83,108.02,17.6
+2024-Q3,Web Development,Technology,185,71.48,11.8
+2024-Q3,Mobile App Development,Technology,238,80.47,19.0
+2024-Q3,Data Analysis,Data & AI,233,78.65,34.1
+2024-Q3,Machine Learning,Data & AI,172,105.39,37.2
+2024-Q3,AI/LLM Engineering,Data & AI,205,118.56,76.0
+2024-Q3,UI/UX Design,Design,157,67.17,23.1
+2024-Q3,Graphic Design,Design,197,50.64,4.0
+2024-Q3,Content Writing,Content,161,37.97,7.2
+2024-Q3,SEO/SEM,Marketing,202,63.46,12.5
+2024-Q3,Social Media Marketing,Marketing,125,42.59,21.1
+2024-Q3,Digital Marketing,Marketing,203,53.34,17.0
+2024-Q3,Video Editing,Content,193,48.84,28.2
+2024-Q3,Cloud/DevOps,Technology,194,102.64,26.5
+2024-Q3,Cybersecurity,Technology,183,106.85,43.6
+2024-Q3,Project Management,Business,86,74.72,11.3
+2024-Q3,Financial Consulting,Business,175,98.62,12.7
+2024-Q3,Legal Consulting,Business,114,106.12,7.2
+2024-Q3,Translation,Content,82,33.72,-4.7
+2024-Q3,3D Modeling,Design,92,59.99,24.4
+2024-Q3,Blockchain Development,Technology,199,114.11,12.0
+2024-Q4,Web Development,Technology,176,72.08,13.4
+2024-Q4,Mobile App Development,Technology,198,82.41,21.3
+2024-Q4,Data Analysis,Data & AI,231,80.64,35.4
+2024-Q4,Machine Learning,Data & AI,73,108.12,47.4
+2024-Q4,AI/LLM Engineering,Data & AI,113,122.5,79.6
+2024-Q4,UI/UX Design,Design,159,71.31,20.4
+2024-Q4,Graphic Design,Design,210,51.93,4.4
+2024-Q4,Content Writing,Content,104,37.92,9.1
+2024-Q4,SEO/SEM,Marketing,149,60.9,12.9
+2024-Q4,Social Media Marketing,Marketing,203,46.62,17.2
+2024-Q4,Digital Marketing,Marketing,93,56.81,16.0
+2024-Q4,Video Editing,Content,81,52.46,27.0
+2024-Q4,Cloud/DevOps,Technology,78,101.59,27.6
+2024-Q4,Cybersecurity,Technology,201,117.45,30.5
+2024-Q4,Project Management,Business,201,72.16,11.2
+2024-Q4,Financial Consulting,Business,150,93.7,12.0
+2024-Q4,Legal Consulting,Business,125,106.0,8.7
+2024-Q4,Translation,Content,58,35.2,-4.6
+2024-Q4,3D Modeling,Design,71,62.68,22.6
+2024-Q4,Blockchain Development,Technology,178,116.95,15.0
+2025-Q1,Web Development,Technology,174,72.67,12.3
+2025-Q1,Mobile App Development,Technology,61,86.39,15.6
+2025-Q1,Data Analysis,Data & AI,74,80.43,39.3
+2025-Q1,Machine Learning,Data & AI,198,113.44,49.5
+2025-Q1,AI/LLM Engineering,Data & AI,223,130.52,77.6
+2025-Q1,UI/UX Design,Design,186,70.26,23.3
+2025-Q1,Graphic Design,Design,99,54.42,6.0
+2025-Q1,Content Writing,Content,217,41.61,9.1
+2025-Q1,SEO/SEM,Marketing,146,64.43,12.5
+2025-Q1,Social Media Marketing,Marketing,207,46.81,21.0
+2025-Q1,Digital Marketing,Marketing,160,55.18,16.4
+2025-Q1,Video Editing,Content,116,51.77,28.7
+2025-Q1,Cloud/DevOps,Technology,149,100.56,26.7
+2025-Q1,Cybersecurity,Technology,165,111.38,31.9
+2025-Q1,Project Management,Business,210,78.68,10.1
+2025-Q1,Financial Consulting,Business,78,102.64,11.2
+2025-Q1,Legal Consulting,Business,133,108.43,7.2
+2025-Q1,Translation,Content,50,33.69,-4.9
+2025-Q1,3D Modeling,Design,105,61.84,29.0
+2025-Q1,Blockchain Development,Technology,218,113.73,15.0
